@@ -1,0 +1,898 @@
+
+* {
+    box-sizing: border-box;
+     margin: 0;
+        padding: 0;
+}
+
+html, body {
+    font-size: 14px;
+    width: 100%;
+    height: 100%;
+    overflow-x: hidden;
+    background: rgb(35, 35, 35);
+}
+
+.v26_9, .v16_23, .v26_8, .v25_3 {
+    display: flex;
+        align-items: center;
+        height: 45px;
+         top: 25px;
+
+}
+
+.v2_2 {
+    width: 100%;
+    height: 970px;
+    opacity: 1;    
+    position: relative;   
+    top: 0px;   
+    left: 0px;   
+    overflow: hidden;
+    }
+.v26_9 {
+    width: 150px;
+    color: rgba(255,255,255,1);
+    position: absolute;
+    top: 14px;
+    left: 21px;
+    font-family: Montserrat;
+    font-weight: Bold;
+    font-size: 36px;
+    opacity: 1;
+    text-align: left;
+}
+
+
+.v16_23 {
+    display: inline-flex;
+    justify-content: center;
+    align-items: center;
+    position: absolute;
+    left: 50%;
+    transform: translateX(-50%);
+    font-family: Montserrat;
+    font-weight: Medium;
+    font-size: 20px;
+    opacity: 1;
+    color: white;
+    z-index: 10;
+    line-height: 1;
+    top: 12px;
+
+
+}
+
+
+.v16_23 a {
+    text-decoration: none;
+    color: inherit;
+    margin: 0 10px; 
+    transition: color 0.3s ease-in-out;
+}
+
+.v16_23 a:hover {
+    color: yellow;
+}
+
+.v16_9 {
+    width: 858px;
+    height: 400px;
+    background: url("../images/v16_9.png");
+    background-repeat: no-repeat;
+    background-position: center center;
+    background-size: cover;
+    opacity: 1;
+    position: absolute;
+    top: 302px;
+    left: 787px;
+    overflow: hidden;
+}
+
+
+.v16_11 {
+    width: 854px;
+    color: rgba(255,255,255,1);
+    position: absolute;
+    top: 135px;
+    left: 21px;
+    font-family: Inter;
+    font-weight: Bold;
+    font-size: 55px;
+    opacity: 1;
+    text-align: left;
+}
+
+
+.v16_12 {
+    width: 570px;
+    color: rgba(255,255,255,1);
+    position: absolute;
+    top: 242px;
+    left: 21px;
+    font-family: Montserrat;
+    font-weight: Bold;
+    font-size: 32px;
+    opacity: 1;
+    text-align: left;
+    padding-left: 25px;
+}
+
+.v16_12::before {
+    content: '•';
+    color: rgba(222,180,34,1);
+    font-size: 32px; /* Размер точки */
+    position: absolute;
+    left: 0;
+    top: -2px;
+}
+
+.v16_13 {
+    width: 592px;
+    color: rgba(255,255,255,1);
+    position: absolute;
+    top: 475px;
+    left: 25px;
+    font-family: Montserrat;
+    font-weight: Medium;
+    font-size: 25px;
+    opacity: 1;
+    text-align: left;
+}
+
+.v16_14 {
+    width: 587px;
+    color: rgba(255,255,255,1);
+    position: absolute;
+    top: 135px;
+    left: 1012px;
+    font-family: Montserrat;
+    font-weight: Medium;
+    font-size: 55px;
+    opacity: 1;
+    text-align: left;
+    text-decoration: underline;
+    text-decoration-color: rgba(222,180,34,1);
+    text-decoration-thickness: 5px;
+    text-underline-offset: 15px;
+}
+
+.v16_15 {
+    width: 570px;
+    color: rgba(255,255,255,1);
+    position: absolute;
+    top: 350px; /* Под "Автомобили прямо с аукционов Японии" */
+    left: 21px; /* Такое же как у .v16_12 */
+    font-family: Montserrat;
+    font-weight: Bold;
+    font-size: 32px; /* Немного меньше основного заголовка */
+    opacity: 1;
+    text-align: left;
+    line-height: 1.2;
+    padding-left: 25px;
+}
+
+.v16_15::before {
+    content: '•';
+    color: rgba(222,180,34,1);
+    font-size: 28px;
+    position: absolute;
+    left: 0;
+    top: -1px;
+}
+
+
+.v16_16 {
+    width: 590px;
+    color: rgba(255,255,255,1);
+    position: absolute;
+    top: 135px;
+    left: 1012px;
+    font-size: 55px;
+    opacity: 1;
+    text-align: left;
+}
+
+
+
+.knopka_zakazat {
+    width: 538px;
+    height: 135px;
+    background-color: #DDB422;
+    color: black;
+    text-decoration: none;
+    font-family: Montserrat;
+    font-weight: Bold;
+    font-size: 28px;
+    opacity: 1;
+    border-radius: 68px;
+    border: none;
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    position: absolute;
+    top: 550px;
+    left: 21px;
+    transition: all 0.3s ease-in-out;
+}
+
+.knopka_zakazat:hover {
+transform: translateY(-2px);
+}
+
+.obzor {
+    width: 48px;
+    height: 48px;
+    background: url("../images/v16_20.png");
+    background-repeat: no-repeat;
+    background-position: center center;
+    background-size: cover;
+    opacity: 1;
+    position: absolute;
+    top: 862px;
+    left: 180px;
+    overflow: hidden;
+    border: none;
+    cursor: pointer;
+
+}
+
+.v16_22 {
+    width: 162px;
+    color: rgba(255,255,255,1);
+    position: absolute;
+    top: 868px;
+    left: 21px;
+    font-family: Montserrat;
+    font-weight: Medium;
+    font-size: 15px;
+    opacity: 1;
+    text-align: left;
+}
+
+.knopka_zakaz {
+        background: rgba(222,180,34,1);
+        color: black;
+        border: none;
+        border-radius: 68px;
+        padding: 10px 25px;
+        text-decoration: none;
+        font-family: Montserrat;
+        font-weight: Bold;
+        font-size: 18px;
+        cursor: pointer;
+        position: absolute;
+        top: 15px;
+        right: 21px;
+        height: 45px;
+        transition: all 0.3s ease-in-out;
+        z-index: 10;
+
+    }
+
+    .knopka_zakaz:hover {
+    background: rgba(255, 210, 50, 1);
+    transform: translateY(-2px);
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.2);
+    }
+
+
+
+
+/* Преимущества */
+.page2 {
+    width: 100%;
+        min-height: 100vh;
+        background: rgb(35, 35, 35);
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        align-items: center;
+        padding: 40px 20px;
+}
+
+/* Верхний текст */
+.top-text {
+   text-align: center;
+       margin-bottom: 60px;
+       max-width: 800px;
+}
+
+.title {
+     color: white;
+         font-family: 'Inter', sans-serif;
+         font-size: 48px;
+         font-weight: bold;
+         margin-bottom: 20px;
+}
+
+.subtitle {
+    color: rgba(222, 180, 34, 1);
+        font-family: 'Montserrat', sans-serif;
+        font-size: 20px;
+        font-weight: 500;
+        line-height: 1.5;
+}
+
+/* Карточки */
+.cards {
+     display: flex;
+        justify-content: center;
+        gap: 30px;
+        flex-wrap: wrap;
+        max-width: 1200px;
+}
+
+/* Карточка */
+.card {
+      width: 250px;
+        padding: 30px 20px;
+        background: rgba(255, 255, 255, 0.05);
+        border-radius: 15px;
+        border: 1px solid rgba(255, 255, 255, 0.1);
+        text-align: center;
+        transition: all 0.3s ease;
+}
+
+.card:hover {
+      transform: translateY(-10px);
+        background: rgba(255, 255, 255, 0.08);
+        border-color: rgba(222, 180, 34, 0.5);
+}
+
+/* Иконка */
+.icon {
+     width: 60px;
+       height: 60px;
+       margin: 0 auto 20px;
+       background-size: contain;
+       background-repeat: no-repeat;
+       background-position: center;
+       filter: brightness(0) invert(1) sepia(1) saturate(5) hue-rotate(5deg);
+}
+
+.card:hover .icon {
+    transform: scale(1.2);
+}
+
+/* Заголовок карточки */
+.card-title {
+    color: white;
+        font-family: 'Montserrat', sans-serif;
+        font-size: 20px;
+        font-weight: 600;
+        margin-bottom: 10px;
+        display: block;
+}
+
+.card:hover .card-title {
+    color: rgba(222, 180, 34, 1);
+}
+
+/* Текст карточки */
+.card-text {
+     color: rgba(255, 255, 255, 0.7);
+        font-family: 'Montserrat', sans-serif;
+        font-size: 15px;
+        line-height: 1.5;
+}
+
+.card:hover .card-text {
+    color: rgba(255, 255, 255, 0.9);
+}
+
+.page2 {
+    display: flex !important;
+    flex-direction: column !important;
+    justify-content: center !important;
+    align-items: center !important;
+    text-align: center !important;
+}
+
+.top-text {
+    text-align: center !important;
+    width: 100% !important;
+}
+
+.title, .subtitle {
+    text-align: center !important;
+    margin-left: auto !important;
+    margin-right: auto !important;
+    display: block !important;
+}
+
+.subtitle {
+    max-width: 700px !important;
+}
+
+
+/* Секция с авто */
+.cars {
+    max-width: 1200px;
+    margin: 50px auto;
+    padding: 20px;
+    text-align: center;
+}
+
+.cars h2 {
+    color: white;
+    font-size: 32px;
+    margin-bottom: 30px;
+}
+
+
+/* Каталог авто */
+.auto-katalog {
+    width: 100%;
+    padding: 50px 20px;
+    text-align: center;
+    background: #2a2a2a;
+    margin-top: 50px;
+}
+
+.auto-katalog h2 {
+    color: white;
+    font-size: 36px;
+    margin-bottom: 10px;
+}
+
+.auto-katalog > p {
+    color: #ffcc00;
+    font-size: 18px;
+    margin-bottom: 40px;
+}
+
+/* Каталог авто */
+.auto-katalog {
+    width: 100%;
+    padding: 50px 20px;
+    text-align: center;
+    background: #232323; /* Такой же фон как везде */
+    margin-top: 50px;
+}
+
+.auto-katalog h2 {
+    color: white;
+    font-family: 'Inter', sans-serif; /* Такой же шрифт как в заголовках */
+    font-size: 36px;
+    margin-bottom: 10px;
+}
+
+.auto-katalog > p {
+    color: #DEB422; /* Жёлтый как у кнопок */
+    font-family: 'Montserrat', sans-serif; /* Такой же шрифт как в тексте */
+    font-size: 18px;
+    margin-bottom: 40px;
+}
+
+/* Список авто в линию */
+.avto-spisok {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 25px;
+    margin-bottom: 40px;
+}
+
+/* Карточка авто */
+.avto-kartochka {
+    width: 270px;
+    background: rgba(255, 255, 255, 0.05); /* Полупрозрачный как у карточек преимуществ */
+    border-radius: 15px;
+    padding: 20px;
+    text-align: center;
+    border: 1px solid rgba(255, 255, 255, 0.1); /* Тонкая рамка */
+    font-family: 'Montserrat', sans-serif; /* Единый шрифт */
+     transition: all 0.3s ease;
+}
+
+.avto-kartochka:hover {
+    transform: scale(1.05); /* Увеличение на 5% */
+    background: rgba(255, 255, 255, 0.08);
+    border-color: #DEB422; /* Жёлтая рамка */
+    box-shadow: 0 10px 20px rgba(0, 0, 0, 0.3); /* Тень */
+}
+
+
+.avto-kartochka:nth-child(1) .avto-foto {
+    background-image: url('https://avatars.mds.yandex.net/get-autoru-vos/1936014/4aa6cc546a57ce508829dcbcbfeb26fe/1200x900');
+}
+
+.avto-kartochka:nth-child(2) .avto-foto {
+    background-image: url('https://antiqcar.ru/thumb/2/WVoALZwGPRSRc7O_KEqPNw/r/d/234234245535435345363463532423424.jpg');
+}
+
+.avto-kartochka:nth-child(3) .avto-foto {
+    background-image: url('https://transport.kelsey.host/wp-content/uploads/sites/2/Mazda-RX-7-Bathurst-Type-R-5.jpg');
+}
+
+.avto-kartochka:nth-child(4) .avto-foto {
+    background-image: url('https://avatars.mds.yandex.net/get-autoru-vos/5207412/bc7fd0e1f3f8dd078d5a066a80ef6485/1200x900');
+}
+
+.avto-kartochka:nth-child(5) .avto-foto {
+    background-image: url('https://avatars.mds.yandex.net/get-autoru-vos/2154849/9222b3d8e379e36dd982dc8f1d1caf2f/1200x900');
+}
+
+.avto-kartochka:nth-child(6) .avto-foto {
+    background-image: url('https://avatars.mds.yandex.net/get-autoru-vos/2087846/181fdc0dc2f2dc1c19093b3cb8c60f50/1200x900');
+}
+
+.avto-kartochka:nth-child(7) .avto-foto {
+    background-image: url('https://avatars.mds.yandex.net/get-autoru-vos/4706517/11ae39268ea7c908def34cce8225d06c/1200x900');
+}
+
+.avto-kartochka:nth-child(8) .avto-foto {
+    background-image: url('https://avatars.mds.yandex.net/get-autoru-vos/6026049/908dee44a49080c5b56aad810a6addce/1200x900');
+}
+
+.avto-kartochka:nth-child(9) .avto-foto {
+    background-image: url('https://avatars.mds.yandex.net/get-autoru-vos/11387356/5c3b4174557a0cdcbba757444ad41e89/1200x900');
+}
+
+.avto-kartochka:nth-child(10) .avto-foto {
+    background-image: url('https://avatars.mds.yandex.net/get-autoru-vos/10147541/462ecb62b191fcb40483cbfea4d65b6c/1200x900');
+}
+
+.avto-kartochka:nth-child(11) .avto-foto {
+    background-image: url('https://avatars.mds.yandex.net/get-autoru-vos/1998116/5e16f2e6c34d408b336247263bfafe5f/1200x900');
+}
+
+.avto-kartochka:nth-child(12) .avto-foto {
+    background-image: url('https://avatars.mds.yandex.net/get-autoru-vos/7014699/dfcb33e4864dcf7eafe087936304419d/1200x900');
+}
+
+.avto-foto {
+    width: 100%;
+    height: 160px;
+    background-color: #444;
+    border-radius: 10px;
+    margin-bottom: 15px;
+    background-size: cover;
+    background-position: center;
+}
+
+/* Название авто */
+.avto-kartochka h3 {
+    color: white;
+    font-family: 'Montserrat', sans-serif;
+    font-size: 22px;
+    margin: 10px 0;
+    font-weight: 600;
+}
+
+/* Цена */
+.cena {
+    color: #DEB422; /* Жёлтый как везде */
+    font-family: 'Montserrat', sans-serif;
+    font-size: 24px;
+    font-weight: bold;
+    margin: 10px 0;
+}
+
+/* Срок доставки */
+.srok {
+    color: #aaa;
+    font-family: 'Montserrat', sans-serif;
+    font-size: 16px;
+    margin: 8px 0;
+}
+
+/* Характеристики */
+.harakteristika {
+    color: #ccc;
+    font-family: 'Montserrat', sans-serif;
+    font-size: 15px;
+    margin: 8px 0;
+}
+
+.knopka {
+    display: inline-block;
+    background: #DEB422; /* Такой же жёлтый */
+    color: black;
+    padding: 14px 40px;
+    border-radius: 30px;
+    text-decoration: none;
+    font-family: 'Montserrat', sans-serif;
+    font-weight: bold;
+    font-size: 18px;
+    margin-top: 20px;
+    border: none;
+    cursor: pointer;
+}
+
+.knopka:hover {
+    background: #ffcc33;
+}
+
+
+
+/* Отзывы клиентов */
+.reviews {
+    width: 100%;
+    padding: 60px 20px;
+    text-align: center;
+    background: #232323;
+}
+
+.reviews h2 {
+    color: white;
+    font-family: 'Inter', sans-serif;
+    font-size: 36px;
+    margin-bottom: 10px;
+}
+
+.reviews > p {
+    color: #DEB422;
+    font-family: 'Montserrat', sans-serif;
+    font-size: 18px;
+    margin-bottom: 40px;
+}
+
+/* Список отзывов */
+.review-list {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 25px;
+    margin-bottom: 40px;
+    max-width: 1200px;
+    margin-left: auto;
+    margin-right: auto;
+}
+
+/* Карточка отзыва */
+.review-card {
+    width: 270px;
+    background: rgba(255, 255, 255, 0.05);
+    border-radius: 15px;
+    padding: 25px;
+    text-align: left;
+    border: 1px solid rgba(255, 255, 255, 0.1);
+    font-family: 'Montserrat', sans-serif;
+    transition: all 0.3s ease;
+}
+
+.review-card:hover {
+    transform: translateY(-5px);
+    background: rgba(255, 255, 255, 0.08);
+    border-color: #DEB422;
+}
+
+/* Звёзды рейтинга */
+.stars {
+    color: #DEB422;
+    font-size: 22px;
+    margin-bottom: 15px;
+}
+
+/* Текст отзыва */
+.review-text {
+    color: #ccc;
+    font-size: 16px;
+    line-height: 1.5;
+    margin-bottom: 20px;
+    font-style: italic;
+}
+
+/* Автор отзыва */
+.review-author {
+    border-top: 1px solid rgba(255, 255, 255, 0.1);
+    padding-top: 15px;
+}
+
+.author-name {
+    color: white;
+    font-size: 16px;
+    font-weight: 600;
+    margin-bottom: 5px;
+}
+
+.author-city {
+    color: #aaa;
+    font-size: 14px;
+}
+
+/* Кнопка всех отзывов */
+.all-reviews-btn {
+    display: inline-block;
+    background: transparent;
+    color: #DEB422;
+    padding: 12px 35px;
+    border-radius: 30px;
+    text-decoration: none;
+    font-family: 'Montserrat', sans-serif;
+    font-weight: bold;
+    font-size: 18px;
+    border: 2px solid #DEB422;
+    transition: all 0.3s ease;
+}
+
+.all-reviews-btn:hover {
+    background: #DEB422;
+    color: black;
+}
+
+
+
+/* Подвал сайта */
+.footer {
+    width: 100%;
+    background: #1a1a1a;
+    padding: 50px 20px;
+    color: white;
+    font-family: 'Montserrat', sans-serif;
+}
+
+.footer-content {
+    max-width: 1200px;
+    margin: 0 auto;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    gap: 40px;
+}
+
+.footer-section {
+    flex: 1;
+    min-width: 200px;
+}
+
+.footer-section h3 {
+    color: #DEB422;
+    font-size: 20px;
+    margin-bottom: 20px;
+    font-family: 'Inter', sans-serif;
+}
+
+.footer-section p {
+    color: #aaa;
+    font-size: 15px;
+    margin: 8px 0;
+    line-height: 1.5;
+}
+
+.footer-section a {
+    display: block;
+    color: #ccc;
+    text-decoration: none;
+    font-size: 15px;
+    margin: 8px 0;
+    transition: color 0.3s;
+}
+
+.footer-section a:hover {
+    color: #DEB422;
+}
+
+/* Соцсети */
+.social-links {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+}
+
+.social-links a {
+    background: #333;
+    color: white;
+    padding: 8px 15px;
+    border-radius: 5px;
+    text-decoration: none;
+    font-size: 14px;
+    transition: all 0.3s;
+}
+
+.social-links a:hover {
+    background: #DEB422;
+    color: black;
+}
+
+
+
+
+/* Секция контактов */
+.contacts-section {
+    width: 100%;
+    padding: 80px 20px;
+    background: rgb(40, 40, 40);
+    text-align: center;
+}
+
+.contacts-title {
+    color: white;
+    font-family: 'Inter', sans-serif;
+    font-size: 36px;
+    margin-bottom: 15px;
+}
+
+.contacts-subtitle {
+    color: #DEB422;
+    font-family: 'Montserrat', sans-serif;
+    font-size: 18px;
+    margin-bottom: 60px;
+}
+
+/* Сетка контактов */
+.contacts-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 30px;
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+/* Карточка контакта */
+.contact-item {
+    background: rgba(255, 255, 255, 0.05);
+    border-radius: 15px;
+    padding: 30px 20px;
+    border: 1px solid rgba(255, 255, 255, 0.1);
+    transition: all 0.3s ease;
+}
+
+.contact-item:hover {
+    transform: translateY(-5px);
+    background: rgba(255, 255, 255, 0.08);
+    border-color: #DEB422;
+}
+
+/* Иконка */
+.contact-icon {
+    font-size: 40px;
+    margin-bottom: 15px;
+    color: #DEB422;
+}
+
+/* Тип контакта */
+.contact-type {
+    color: white;
+    font-family: 'Montserrat', sans-serif;
+    font-size: 22px;
+    margin-bottom: 10px;
+    font-weight: 600;
+}
+
+/* Информация */
+.contact-info {
+    color: #DEB422;
+    font-family: 'Montserrat', sans-serif;
+    font-size: 18px;
+    font-weight: bold;
+    margin-bottom: 5px;
+}
+
+.contact-time,
+.contact-desc {
+    color: #ccc;
+    font-family: 'Montserrat', sans-serif;
+    font-size: 14px;
+    margin-top: 5px;
+}
+
+/* Соцсети */
+.social-icons {
+    display: flex;
+    justify-content: center;
+    gap: 15px;
+    flex-wrap: wrap;
+    margin-top: 15px;
+}
+
+.social-icon {
+    display: inline-block;
+    background: #333;
+    color: white;
+    padding: 8px 15px;
+    border-radius: 20px;
+    text-decoration: none;
+    font-family: 'Montserrat', sans-serif;
+    font-size: 14px;
+    transition: all 0.3s ease;
+}
+
+.social-icon:hover {
+    background: #DEB422;
+    color: black;
+}
+

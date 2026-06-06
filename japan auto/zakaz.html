@@ -1,0 +1,151 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <link href="https://fonts.googleapis.com/css?family=Inter&display=swap" rel="stylesheet" />
+    <link href="https://fonts.googleapis.com/css?family=Montserrat&display=swap" rel="stylesheet" />
+    <link href="./css/main.css" rel="stylesheet">
+    <title>Оформление заказа - JapCars</title>
+    <style>
+
+        .order-page {
+            padding: 100px 20px;
+            min-height: 80vh;
+        }
+
+        .order-form {
+            max-width: 600px;
+            margin: 0 auto;
+            background: rgba(255,255,255,0.05);
+            padding: 40px;
+            border-radius: 15px;
+            border: 1px solid rgba(222,180,34,0.3);
+        }
+
+        .order-title {
+            color: white;
+            text-align: center;
+            font-family: 'Inter', sans-serif;
+            font-size: 36px;
+            margin-bottom: 30px;
+        }
+
+        .form-input {
+            width: 100%;
+            padding: 15px;
+            margin: 15px 0;
+            background: rgba(255,255,255,0.1);
+            border: 1px solid #444;
+            border-radius: 8px;
+            color: white;
+            font-family: 'Montserrat', sans-serif;
+            font-size: 16px;
+        }
+
+        .submit-btn {
+            width: 100%;
+            padding: 18px;
+            background: #DEB422;
+            color: black;
+            border: none;
+            border-radius: 8px;
+            font-family: 'Montserrat', sans-serif;
+            font-size: 20px;
+            font-weight: bold;
+            margin-top: 20px;
+            cursor: pointer;
+        }
+
+        .back-link {
+            text-align: center;
+            margin-top: 30px;
+        }
+
+        .back-link a {
+            color: #DEB422;
+            text-decoration: none;
+            font-family: 'Montserrat', sans-serif;
+        }
+    </style>
+</head>
+<body>
+
+<div class="header-wrapper">
+    <span class="v26_9">JapCars</span>
+    <nav class="v16_23">
+        <a href="siteryndin.html">Главная</a>
+        <a href="siteryndin.html#kontakt">Контакты</a>
+        <a href="catalog.html">Все авто</a>
+        <a href="klient.html">Отзывы</a>
+    </nav>
+
+
+</div>
+
+<!-- заказ форма -->
+<div class="order-page">
+    <div class="order-form">
+        <h1 class="order-title">Оформление заказа</h1>
+
+        <form action="spasibo.html" method="get">
+            <input class="form-input" type="text" name="name" placeholder="Имя" required>
+
+            <input class="form-input" type="text" name="surname" placeholder="Фамилия" required>
+
+            <input class="form-input" type="text" name="patronymic" placeholder="Отчество">
+
+            <input class="form-input" type="tel" name="phone" placeholder="Номер телефона" required>
+
+            <input class="form-input" type="text" name="car_model" placeholder="Желаемая модель авто" required>
+
+            <button type="submit" class="submit-btn">Отправить заявку</button>
+        </form>
+
+        <div class="back-link">
+            <a href="siteryndin.html">← Вернуться на главную</a>
+        </div>
+    </div>
+</div>
+
+
+    <footer class="footer">
+    <div class="footer-content">
+
+        <div class="footer-section">
+            <h3>Контакты</h3>
+            <p>📞 8 (999) 999-99-99</p>
+            <p>✉️ info@japcars.ru</p>
+            <p>📍 Энгельс, ул. Тельмана, 15</p>
+            <p>🕒 Пн-Пт: 9:00-18:00</p>
+        </div>
+
+
+        <div class="footer-section">
+            <h3>Навигация</h3>
+            <a href="siteryndin.html">Главная</a>
+            <a href="siteryndin.html#plusy">Преимущества</a>
+            <a href="catalog.html">Каталог авто</a>
+            <a href="klient.html">Отзывы</a>
+            <a href="siteryndin.html#kontakt">Контакты</a>
+        </div>
+
+        <div class="footer-section">
+            <h3>Информация</h3>
+            <p>ИП Рындин А.Д.</p>
+            <p>ИНН 1234567890</p>
+            <p>ОГРНИП 1234567890123</p>
+            <p>© 2025 JapCars</p>
+        </div>
+
+        <div class="footer-section">
+            <h3>Мы в соцсетях</h3>
+            <div class="social-links">
+                <a href="#">VK</a>
+                <a href="#">Telegram</a>
+                <a href="#">WhatsApp</a>
+                <a href="#">YouTube</a>
+            </div>
+
+        </div>
+</body>
+</body>
+</html>

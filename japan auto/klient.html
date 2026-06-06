@@ -1,0 +1,267 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <link href="https://fonts.googleapis.com/css?family=Inter&display=swap" rel="stylesheet" />
+    <link href="https://fonts.googleapis.com/css?family=Montserrat&display=swap" rel="stylesheet" />
+    <link href="./css/main.css" rel="stylesheet" />
+    <title>Отзывы - JapCars</title>
+    <style>
+        .full-klient {
+            padding: 80px 20px;
+            background: #232323;
+        }
+
+        .catalog-klient {
+            text-align: center;
+            margin-bottom: 50px;
+        }
+
+       .klient-header {
+            text-align: center;
+            margin-bottom: 50px;
+        }
+
+        .klient-header h1 {
+            color: white;
+            font-family: 'Inter', sans-serif;
+            font-size: 42px;
+            margin-bottom: 15px;
+        }
+
+        .klient-header p {
+            color: #DEB422;
+            font-family: 'Montserrat', sans-serif;
+            font-size: 20px;
+        }
+
+
+        .all-klient {
+            display: grid;
+            grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+            gap: 30px;
+            max-width: 1200px;
+            margin: 0 auto;
+        }
+
+         .klient-card {
+            width: 270px;
+            background: rgba(255, 255, 255, 0.05);
+            border-radius: 15px;
+            padding: 25px;
+            text-align: left;
+            border: 1px solid rgba(255, 255, 255, 0.1);
+            font-family: 'Montserrat', sans-serif;
+            transition: all 0.3s ease;
+        }
+         .klient-card:hover {
+    transform: translateY(-5px);
+    background: rgba(255, 255, 255, 0.08);
+    border-color: #DEB422;
+}
+
+        .back-button {
+            display: inline-block;
+            background: #DEB422;
+            color: black;
+            padding: 12px 30px;
+            border-radius: 25px;
+            text-decoration: none;
+            font-family: Montserrat;
+            font-size: 15px;
+            font-weight: bold;
+            margin: 50px auto;
+            text-align: center;
+            max-width: 200px;
+        }
+
+        .back-button:hover {
+            background: #ffcc33;
+        }
+    </style>
+</head>
+<body>
+
+<div class="header-wrapper">
+    <span class="v26_9">JapCars</span>
+    <nav class="v16_23">
+        <a href="siteryndin.html">Главная</a>
+        <a href="siteryndin.html#kontakt">Контакты</a>
+        <a href="catalog.html">Все авто</a>
+        <a href="klient.html" style="color:#DEB422;">Отзывы</a>
+    </nav>
+
+    <a href="zakaz.html" class="knopka_zakaz">Оставить заявку</a>
+</div>
+
+
+<div class="full-klient">
+    <div class="klient-header">
+        <h1>Отзывы наших клиентов</h1>
+        <p>Посмотрите, что о нас думают наши покупатели</p>
+    </div>
+
+    <div class="all-klient">
+
+        <div class="klient-card">
+            <div class="stars">★★★★★</div>
+            <p class="review-text">"Отличный сервис! Toyota Mark II пригнали за 50 дней, как и обещали. Машина в идеальном состоянии."</p>
+            <div class="review-author">
+                <div class="author-name">Иван Петров</div>
+                <div class="author-city">Москва</div>
+            </div>
+        </div>
+
+        <!-- Отзыв 2 -->
+        <div class="klient-card">
+            <div class="stars">★★★★★</div>
+            <p class="review-text">"Всё прозрачно, никаких скрытых платежей. Nissan Skyline приехал даже раньше срока. Рекомендую!"</p>
+            <div class="review-author">
+                <div class="author-name">Анна Смирнова</div>
+                <div class="author-city">Санкт-Петербург</div>
+            </div>
+        </div>
+
+        <!-- Отзыв 3 -->
+        <div class="klient-card">
+            <div class="stars">★★★★☆</div>
+            <p class="review-text">"Хорошая работа. Машина соответствует описанию. Единственное - ждал на 5 дней дольше обещанного."</p>
+            <div class="review-author">
+                <div class="author-name">Сергей Иванов</div>
+                <div class="author-city">Казань</div>
+            </div>
+        </div>
+
+        <!-- Отзыв 4 и тд -->
+        <div class="klient-card">
+            <div class="stars">★★★★★</div>
+            <p class="review-text">"Первый раз покупал авто из Японии. Всё объяснили, помогли с документами. Mazda RX-7 - мечта сбылась!"</p>
+            <div class="review-author">
+                <div class="author-name">Дмитрий Козлов</div>
+                <div class="author-city">Екатеринбург</div>
+            </div>
+        </div>
+
+        <div class="klient-card">
+            <div class="stars">★★★★★</div>
+            <p class="review-text">"Парни молодцы!Со всем помогли, подобрали авто, доставили быстро, порекомендую всем!"</p>
+            <div class="review-author">
+                <div class="author-name">Василий Абрамов</div>
+                <div class="author-city">Энгельс</div>
+            </div>
+        </div>
+
+        <div class="klient-card">
+            <div class="stars">★★★★☆</div>
+            <p class="review-text">"Автомобиль пришел в идеале,за исключением пары царапин на капоте!"</p>
+            <div class="review-author">
+                <div class="author-name">Сергей Сухарин</div>
+                <div class="author-city">Пенза</div>
+            </div>
+        </div>
+
+        <div class="klient-card">
+            <div class="stars">★★★★★</div>
+            <p class="review-text">"Хороший сервис, хорошие менеджеры, сайт удобный. Все прекрасно."</p>
+            <div class="review-author">
+                <div class="author-name">Михаил Зернов</div>
+                <div class="author-city">Самара</div>
+            </div>
+        </div>
+
+        <div class="klient-card">
+            <div class="stars">★★★★★</div>
+            <p class="review-text">"Хочу выразить огромную благодарность команде за высшее качество!"</p>
+            <div class="review-author">
+                <div class="author-name">Василий Абрамов</div>
+                <div class="author-city">Вольск</div>
+            </div>
+        </div>
+
+        <div class="klient-card">
+            <div class="stars">★★★★★</div>
+            <p class="review-text">"Пожалуй, единственный адекватный сервис в стране!"</p>
+            <div class="review-author">
+                <div class="author-name">Алексей Иванов</div>
+                <div class="author-city">Саратов</div>
+            </div>
+        </div>
+
+        <div class="klient-card">
+            <div class="stars">★★☆☆☆</div>
+            <p class="review-text">"Машмина пришла с помятым крылом, трещина на фаре..."</p>
+            <div class="review-author">
+                <div class="author-name">Павел Василевский</div>
+                <div class="author-city">Львов</div>
+            </div>
+        </div>
+
+        <div class="klient-card">
+            <div class="stars">★★★★★</div>
+            <p class="review-text">"Сивик пришел весь в идеале,не тачка - а зверь!"</p>
+            <div class="review-author">
+                <div class="author-name">Алексей Людской</div>
+                <div class="author-city">Тула</div>
+            </div>
+        </div>
+
+        <div class="klient-card">
+            <div class="stars">★★★★★</div>
+            <p class="review-text">"Ждал долго,но оно того стоило, спасибо парни!"</p>
+            <div class="review-author">
+                <div class="author-name">Константин Вшивцев</div>
+                <div class="author-city">Могилев</div>
+            </div>
+        </div>
+
+    </div>
+
+    <div style="text-align:center;">
+        <a href="siteryndin.html" class="back-button">Вернуться на главную</a>
+    </div>
+</div>
+
+
+<footer class="footer">
+    <div class="footer-content">
+
+        <div class="footer-section">
+            <h3>Контакты</h3>
+            <p>📞 8 (999) 999-99-99</p>
+            <p>✉️ info@japcars.ru</p>
+            <p>📍 Энгельс, ул. Тельмана, 15</p>
+            <p>🕒 Пн-Пт: 9:00-18:00</p>
+        </div>
+
+
+        <div class="footer-section">
+            <h3>Навигация</h3>
+            <a href="siteryndin.html">Главная</a>
+            <a href="siteryndin.html#plusy">Преимущества</a>
+            <a href="catalog.html">Каталог авто</a>
+            <a href="klient.html">Отзывы</a>
+            <a href="siteryndin.html#kontakt">Контакты</a>
+        </div>
+
+
+        <div class="footer-section">
+            <h3>Мы в соцсетях</h3>
+            <div class="social-links">
+                <a href="#">VK</a>
+                <a href="#">Telegram</a>
+                <a href="#">WhatsApp</a>
+                <a href="#">YouTube</a>
+            </div>
+        </div>
+
+
+        <div class="footer-section">
+            <h3>Информация</h3>
+            <p>ИП Рындин А.Д.</p>
+            <p>ИНН 1234567890</p>
+            <p>ОГРНИП 1234567890123</p>
+            <p>© 2025 JapCars. Все права защищены</p>
+        </div>
+    </div>
+</footer>
+</body>
+</html>
