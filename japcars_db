@@ -1,0 +1,189 @@
+DROP TABLE IF EXISTS Reviews CASCADE;
+DROP TABLE IF EXISTS OrderRequests CASCADE;
+DROP TABLE IF EXISTS Clients CASCADE;
+DROP TABLE IF EXISTS Cars CASCADE;
+DROP TABLE IF EXISTS Brands CASCADE;
+
+
+CREATE TABLE Brands (
+BrandID SERIAL PRIMARY KEY, --идентификатор бренда
+Name VARCHAR(50) NOT NULL UNIQUE, --название бренда
+Country VARCHAR(50) DEFAULT 'Япония' --страна производителя
+);
+
+
+CREATE TABLE Cars (
+CarID SERIAL PRIMARY KEY, --идентификатор авто
+BrandID INT NOT NULL, --ссылка на бренд
+model VARCHAR(50) NOT NULL, --модель авто
+year INT CHECK (year >= 1990), --год выпуска авто
+engine_volume NUMERIC(3,1), --мощность двигателя
+price NUMERIC(12,2) NOT NULL, --цена авто
+status VARCHAR(20) DEFAULT 'В наличии' --статус авто
+);
+
+
+CREATE TABLE Clients (
+ClientID SERIAL PRIMARY KEY, --идентификатор клиента
+FirstName VARCHAR(50) NOT NULL, --имя
+LastName VARCHAR(50) NOT NULL, --фамилия
+Patronymic VARCHAR(50), --отчество
+phone VARCHAR(20) NOT NULL UNIQUE, --номер телефона
+email VARCHAR(100) --эл.почта
+);
+
+
+CREATE TABLE OrderRequests (
+OrderID SERIAL PRIMARY KEY, --идентификатор заявки
+ClientID INT NOT NULL, --ссылка на клиента
+CarID INT, --ссылка на авто
+status VARCHAR(20) DEFAULT 'Новая', --статус заявки
+OrderDate TIMESTAMP DEFAULT CURRENT_TIMESTAMP --время добавления заявки
+);
+
+
+CREATE TABLE Reviews (
+ReviewID SERIAL PRIMARY KEY, --идентификатор отзыва
+ClientID INT NOT NULL, --ссылка на клиента
+content TEXT NOT NULL, --текст отзыва
+rating INT CHECK (rating BETWEEN 1 AND 5), --оценка
+ReviewDate DATE DEFAULT CURRENT_DATE --дата добавления отзыва
+);
+
+
+CREATE ROLE client_japcars NOLOGIN;
+CREATE ROLE admin_japcars LOGIN PASSWORD 'admin123';
+
+CREATE OR REPLACE FUNCTION get_cars()
+RETURNS TABLE (car_id INT, brand VARCHAR, model VARCHAR, price NUMERIC) 
+LANGUAGE plpgsql
+AS $$
+BEGIN
+    RETURN QUERY
+    SELECT c.CarID, b.Name, c.model, c.price
+    FROM Cars c
+    JOIN Brands b ON c.BrandID = b.BrandID
+    WHERE c.status = 'В наличии';
+END;
+$$;
+GRANT EXECUTE ON FUNCTION get_available_cars() TO cli-ent_japcars;
+
+SELECT * FROM get_cars();
+
+
+
+CREATE OR REPLACE PROCEDURE create_order(
+    p_ClientID INT,
+    p_CarID    INT
+)
+LANGUAGE plpgsql
+AS $$
+BEGIN
+    INSERT INTO OrderRequests (ClientID, CarID, status)
+    VALUES (p_ClientID, p_CarID, 'Новая');
+END;
+$$;
+
+GRANT EXECUTE ON PROCEDURE create_order(INT, INT) TO cli-ent_japcars;
+REVOKE INSERT ON OrderRequests FROM client_japcars;
+
+CALL create_order_request(1, 2);
+SELECT * FROM OrderRequests;
+
+
+
+CREATE OR REPLACE FUNCTION update_trigger()
+RETURNS TRIGGER AS $$
+BEGIN
+    UPDATE Cars
+    SET status = 'Забронирован'
+    WHERE CarID = NEW.CarID AND status = 'В наличии';
+    
+    RETURN NEW;
+END;
+$$ LANGUAGE plpgsql;
+
+CREATE TRIGGER after_order
+AFTER INSERT ON OrderRequests
+FOR EACH ROW
+EXECUTE FUNCTION update_trigger();
+
+SELECT CarID, model, status FROM Cars WHERE CarID = 3;
+CALL create_order_request(2, 3);
+SELECT CarID, model, status FROM Cars WHERE CarID = 3;
+
+
+
+CREATE ROLE client_japcars NOLOGIN;
+CREATE ROLE manager_japcars NOLOGIN;
+CREATE ROLE admin_japcars LOGIN PASSWORD 'admin123';
+
+GRANT SELECT ON Brands, Cars, Reviews TO client_japcars;
+GRANT SELECT, INSERT, UPDATE, DELETE ON Cars, OrderRequests, Reviews TO manager_japcars;
+
+GRANT ALL PRIVILEGES ON ALL TABLES IN SCHEMA public TO admin_japcars;
+GRANT ALL PRIVILEGES ON ALL SEQUENCES IN SCHEMA public TO admin_japcars;
+
+
+GRANT client_japcars TO manager_japcars;
+GRANT manager_japcars TO admin_japcars;
+
+
+SET ROLE client_japcars;
+DELETE FROM Cars WHERE CarID = 1;
+RESET ROLE;
+
+
+
+REVOKE UPDATE ON Cars FROM manager_japcars;
+GRANT UPDATE (model, year, engine_volume, status) ON Cars TO manager_japcars;
+
+
+
+SET ROLE manager_japcars;
+UPDATE Cars SET price = 1000 WHERE CarID = 1;
+
+
+
+SELECT rolname AS "Имя роли", 
+rolsuper AS "Суперпользователь", 
+rolcanlogin AS "Может входить (LOGIN)"
+FROM pg_catalog.pg_roles
+ORDER BY rolname;
+
+
+SELECT grantee AS "Роль", 
+table_name AS "Таблица", 
+privilege_type AS "Право доступа"
+FROM information_schema.role_table_grants
+WHERE grantee IN ('client_japcars', 'manager_japcars', 'admin_japcars')
+AND table_name IN ('brands', 'cars', 'clients', 'orderre-quests', 'reviews')
+ORDER BY grantee, table_name;
+
+
+CREATE OR REPLACE PROCEDURE block_user(p_username VARCHAR)
+LANGUAGE plpgsql
+AS $$
+BEGIN
+EXECUTE format('ALTER ROLE %I NOLOGIN', p_username);
+RAISE NOTICE 'Пользователь % заблокирован из-за подозрительной активности.', p_username;
+END;
+$$;
+
+
+
+CREATE ROLE hacker_japcars LOGIN PASSWORD '12345';
+SELECT rolname AS "Имя роли", rolcanlogin AS "Может входить"
+FROM pg_catalog.pg_roles 
+WHERE rolname = 'hacker_japcars';
+
+
+
+CALL block_suspicious_user('hacker_japcars');
+SELECT rolname AS "Имя роли", rolcanlogin AS "Может входить"
+FROM pg_catalog.pg_roles 
+WHERE rolname = 'hacker_japcars';
+
+
+SELECT archived_count, failed_count, last_archived_wal, last_archived_time
+FROM pg_stat_archiver;
